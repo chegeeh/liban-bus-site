@@ -11,4 +11,4 @@ Custom domain: add a file named `CNAME` containing `libanbusbooking.com` and poi
 
 ## Edit
 - Routes, fares, departure times: `js/data.js` (then update the cards in `routes.html`)
-- WhatsApp / phone number: search for `254107080689` and `0107 080 689`
+- WhatsApp / phone number: search for `254100169540` and `0100 169 540`
