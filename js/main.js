@@ -1,5 +1,5 @@
 (function () {
-  var D = window.LIBAN || { routes: [], wa: '254107080689' };
+  var D = window.LIBAN || { routes: [], wa: '254100169540' };
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var fmt = function (n) { return 'KES ' + n.toLocaleString('en-US'); };
   var wa = function (msg) { return 'https://wa.me/' + D.wa + '?text=' + encodeURIComponent(msg); };
